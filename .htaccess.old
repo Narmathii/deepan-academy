@@ -1,0 +1,56 @@
+# -------------------------------------------------------
+# Enable mod_rewrite
+# -------------------------------------------------------
+RewriteEngine On
+RewriteBase /
+
+# -------------------------------------------------------
+# 1. Root URL "/" → home.php
+# -------------------------------------------------------
+RewriteRule ^$ home.php [L]
+
+# -------------------------------------------------------
+# 2. Handle "/index" → home.php
+# -------------------------------------------------------
+RewriteRule ^index$ home.php [L]
+
+# -------------------------------------------------------
+# 3. Clean URLs for standalone PHP pages
+#    (/about → about.php, /contact → contact.php, etc.)
+# -------------------------------------------------------
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{DOCUMENT_ROOT}/$1.php -f
+RewriteRule ^([a-zA-Z0-9_-]+)$ $1.php [L]
+
+# -------------------------------------------------------
+# 4. WordPress rules (blog posts, pages, etc.)
+# -------------------------------------------------------
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteBase /
+RewriteRule ^index\.php$ - [L]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule . /index.php [L]
+</IfModule>
+
+
+
+# old htaccess
+#<IfModule mod_rewrite.c>
+#RewriteEngine On
+#RewriteBase /
+#RewriteRule ^index.php$ - [L]
+#RewriteCond %{REQUEST_FILENAME} !-f
+#RewriteCond %{REQUEST_FILENAME} !-d
+#RewriteRule . /index.php [L]
+#</IfModule>
+
+# php -- BEGIN cPanel-generated handler, do not edit
+# Set the “ea-php74” package as the default “PHP” programming language.
+#<IfModule mime_module>
+# AddHandler application/x-httpd-ea-php74___lsphp .php .php7 .phtml
+#</IfModule>
+# php -- END cPanel-generated handler, do not edit
+

@@ -1,0 +1,778 @@
+[07-Feb-2025 03:17:54 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 2
+[07-Feb-2025 03:17:54 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 8
+[07-Feb-2025 03:21:24 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 2
+[07-Feb-2025 03:21:24 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 8
+[07-Feb-2025 03:21:24 UTC] PHP Warning:  Undefined array key "pdf_link" in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 67
+[07-Feb-2025 03:21:24 UTC] PHP Warning:  Undefined array key "pdf_link" in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 67
+[07-Feb-2025 03:21:24 UTC] PHP Warning:  Undefined array key "pdf_link" in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 67
+[07-Feb-2025 03:21:24 UTC] PHP Warning:  Undefined array key "pdf_link" in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 67
+[07-Feb-2025 03:21:24 UTC] PHP Warning:  Undefined array key "pdf_link" in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 67
+[07-Feb-2025 03:21:25 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/appteqin/www.deeppanacademy.com/admin/ModelSubQuestionUpload.php on line 2
+[07-Feb-2025 03:21:25 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/ModelSubQuestionUpload.php on line 8
+[07-Feb-2025 03:21:25 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/appteqin/www.deeppanacademy.com/admin/SubCategory.php on line 2
+[07-Feb-2025 03:21:25 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/SubCategory.php on line 8
+[07-Feb-2025 03:21:26 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/appteqin/www.deeppanacademy.com/admin/QuestionCategory.php on line 2
+[07-Feb-2025 03:21:26 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/QuestionCategory.php on line 8
+[07-Feb-2025 03:21:26 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[07-Feb-2025 03:21:26 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[07-Feb-2025 03:21:28 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/appteqin/www.deeppanacademy.com/admin/SubMenuCategory.php on line 2
+[07-Feb-2025 03:21:28 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/SubMenuCategory.php on line 8
+[07-Feb-2025 03:21:29 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/appteqin/www.deeppanacademy.com/admin/Category.php on line 2
+[07-Feb-2025 03:21:29 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/Category.php on line 8
+[07-Feb-2025 03:21:29 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/appteqin/www.deeppanacademy.com/admin/CourseCategory.php on line 2
+[07-Feb-2025 03:21:29 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseCategory.php on line 8
+[07-Feb-2025 03:21:34 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 2
+[07-Feb-2025 03:21:34 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 8
+[07-Feb-2025 03:21:34 UTC] PHP Warning:  Undefined array key "difficulty" in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 61
+[07-Feb-2025 03:21:34 UTC] PHP Warning:  Undefined array key "difficulty" in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 61
+[07-Feb-2025 03:21:34 UTC] PHP Warning:  Undefined array key "difficulty" in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 61
+[07-Feb-2025 03:21:34 UTC] PHP Warning:  Undefined array key "difficulty" in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 61
+[07-Feb-2025 03:21:34 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 2
+[07-Feb-2025 03:21:34 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 8
+[07-Feb-2025 03:21:35 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/appteqin/www.deeppanacademy.com/admin/logout.php on line 3
+[07-Feb-2025 03:21:35 UTC] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/appteqin/www.deeppanacademy.com/admin/logout.php on line 4
+[07-Feb-2025 03:21:35 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/logout.php:1) in /home/appteqin/www.deeppanacademy.com/admin/logout.php on line 5
+[07-Feb-2025 03:21:35 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubMenuCategory.php on line 2
+[07-Feb-2025 03:21:35 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubMenuCategory.php on line 8
+[08-Feb-2025 08:50:38 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php:51
+Stack trace:
+#0 {main}
+  thrown in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 51
+[08-Feb-2025 09:14:14 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/appteqin/www.deeppanacademy.com/admin/SubCategory.php:50
+Stack trace:
+#0 {main}
+  thrown in /home/appteqin/www.deeppanacademy.com/admin/SubCategory.php on line 50
+[08-Feb-2025 10:26:30 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/appteqin/www.deeppanacademy.com/admin/ModelSubQuestionUpload.php:54
+Stack trace:
+#0 {main}
+  thrown in /home/appteqin/www.deeppanacademy.com/admin/ModelSubQuestionUpload.php on line 54
+[08-Feb-2025 12:23:46 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php:53
+Stack trace:
+#0 {main}
+  thrown in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 53
+[08-Feb-2025 15:30:50 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/appteqin/www.deeppanacademy.com/admin/SubMenuCategory.php:48
+Stack trace:
+#0 {main}
+  thrown in /home/appteqin/www.deeppanacademy.com/admin/SubMenuCategory.php on line 48
+[08-Feb-2025 20:49:12 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php:53
+Stack trace:
+#0 {main}
+  thrown in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 53
+[08-Feb-2025 21:17:27 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubMenuCategory.php:88
+Stack trace:
+#0 {main}
+  thrown in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubMenuCategory.php on line 88
+[08-Feb-2025 23:56:41 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/appteqin/www.deeppanacademy.com/admin/QuestionCategory.php:49
+Stack trace:
+#0 {main}
+  thrown in /home/appteqin/www.deeppanacademy.com/admin/QuestionCategory.php on line 49
+[09-Feb-2025 01:17:40 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/appteqin/www.deeppanacademy.com/admin/Category.php:50
+Stack trace:
+#0 {main}
+  thrown in /home/appteqin/www.deeppanacademy.com/admin/Category.php on line 50
+[09-Feb-2025 02:02:09 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/appteqin/www.deeppanacademy.com/admin/CourseCategory.php:49
+Stack trace:
+#0 {main}
+  thrown in /home/appteqin/www.deeppanacademy.com/admin/CourseCategory.php on line 49
+[09-Feb-2025 04:10:05 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/appteqin/www.deeppanacademy.com/admin/SubCategory.php:50
+Stack trace:
+#0 {main}
+  thrown in /home/appteqin/www.deeppanacademy.com/admin/SubCategory.php on line 50
+[09-Feb-2025 08:22:59 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php:51
+Stack trace:
+#0 {main}
+  thrown in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 51
+[09-Feb-2025 09:12:57 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/appteqin/www.deeppanacademy.com/admin/SubMenuCategory.php:48
+Stack trace:
+#0 {main}
+  thrown in /home/appteqin/www.deeppanacademy.com/admin/SubMenuCategory.php on line 48
+[09-Feb-2025 09:33:12 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/appteqin/www.deeppanacademy.com/admin/Category.php:50
+Stack trace:
+#0 {main}
+  thrown in /home/appteqin/www.deeppanacademy.com/admin/Category.php on line 50
+[09-Feb-2025 09:42:04 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/appteqin/www.deeppanacademy.com/admin/CourseCategory.php:49
+Stack trace:
+#0 {main}
+  thrown in /home/appteqin/www.deeppanacademy.com/admin/CourseCategory.php on line 49
+[09-Feb-2025 10:18:09 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php:53
+Stack trace:
+#0 {main}
+  thrown in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 53
+[09-Feb-2025 10:24:31 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php:53
+Stack trace:
+#0 {main}
+  thrown in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 53
+[09-Feb-2025 16:54:08 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/appteqin/www.deeppanacademy.com/admin/QuestionCategory.php:49
+Stack trace:
+#0 {main}
+  thrown in /home/appteqin/www.deeppanacademy.com/admin/QuestionCategory.php on line 49
+[09-Feb-2025 17:29:10 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubMenuCategory.php:88
+Stack trace:
+#0 {main}
+  thrown in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubMenuCategory.php on line 88
+[09-Feb-2025 18:10:36 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/appteqin/www.deeppanacademy.com/admin/ModelSubQuestionUpload.php:54
+Stack trace:
+#0 {main}
+  thrown in /home/appteqin/www.deeppanacademy.com/admin/ModelSubQuestionUpload.php on line 54
+[10-Feb-2025 01:30:29 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php:51
+Stack trace:
+#0 {main}
+  thrown in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 51
+[10-Feb-2025 02:37:59 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/appteqin/www.deeppanacademy.com/admin/CourseCategory.php:49
+Stack trace:
+#0 {main}
+  thrown in /home/appteqin/www.deeppanacademy.com/admin/CourseCategory.php on line 49
+[10-Feb-2025 04:20:35 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/appteqin/www.deeppanacademy.com/admin/ModelSubQuestionUpload.php:54
+Stack trace:
+#0 {main}
+  thrown in /home/appteqin/www.deeppanacademy.com/admin/ModelSubQuestionUpload.php on line 54
+[10-Feb-2025 14:01:20 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/appteqin/www.deeppanacademy.com/admin/QuestionCategory.php:49
+Stack trace:
+#0 {main}
+  thrown in /home/appteqin/www.deeppanacademy.com/admin/QuestionCategory.php on line 49
+[10-Feb-2025 14:11:38 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/appteqin/www.deeppanacademy.com/admin/Category.php:50
+Stack trace:
+#0 {main}
+  thrown in /home/appteqin/www.deeppanacademy.com/admin/Category.php on line 50
+[10-Feb-2025 15:23:02 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/appteqin/www.deeppanacademy.com/admin/SubMenuCategory.php:48
+Stack trace:
+#0 {main}
+  thrown in /home/appteqin/www.deeppanacademy.com/admin/SubMenuCategory.php on line 48
+[10-Feb-2025 18:50:59 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php:53
+Stack trace:
+#0 {main}
+  thrown in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 53
+[10-Feb-2025 21:59:20 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php:53
+Stack trace:
+#0 {main}
+  thrown in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 53
+[10-Feb-2025 23:54:50 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubMenuCategory.php:88
+Stack trace:
+#0 {main}
+  thrown in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubMenuCategory.php on line 88
+[11-Feb-2025 00:09:49 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/appteqin/www.deeppanacademy.com/admin/SubCategory.php:50
+Stack trace:
+#0 {main}
+  thrown in /home/appteqin/www.deeppanacademy.com/admin/SubCategory.php on line 50
+[11-Feb-2025 00:40:02 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php:51
+Stack trace:
+#0 {main}
+  thrown in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 51
+[11-Feb-2025 01:50:14 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/appteqin/www.deeppanacademy.com/admin/CourseCategory.php:49
+Stack trace:
+#0 {main}
+  thrown in /home/appteqin/www.deeppanacademy.com/admin/CourseCategory.php on line 49
+[11-Feb-2025 03:32:59 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/appteqin/www.deeppanacademy.com/admin/ModelSubQuestionUpload.php:54
+Stack trace:
+#0 {main}
+  thrown in /home/appteqin/www.deeppanacademy.com/admin/ModelSubQuestionUpload.php on line 54
+[11-Feb-2025 13:12:16 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/appteqin/www.deeppanacademy.com/admin/QuestionCategory.php:49
+Stack trace:
+#0 {main}
+  thrown in /home/appteqin/www.deeppanacademy.com/admin/QuestionCategory.php on line 49
+[11-Feb-2025 13:24:28 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/appteqin/www.deeppanacademy.com/admin/Category.php:50
+Stack trace:
+#0 {main}
+  thrown in /home/appteqin/www.deeppanacademy.com/admin/Category.php on line 50
+[11-Feb-2025 14:34:41 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/appteqin/www.deeppanacademy.com/admin/SubMenuCategory.php:48
+Stack trace:
+#0 {main}
+  thrown in /home/appteqin/www.deeppanacademy.com/admin/SubMenuCategory.php on line 48
+[11-Feb-2025 18:05:03 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php:53
+Stack trace:
+#0 {main}
+  thrown in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 53
+[16-Feb-2025 11:06:00 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php:53
+Stack trace:
+#0 {main}
+  thrown in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 53
+[16-Feb-2025 19:41:36 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php:51
+Stack trace:
+#0 {main}
+  thrown in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 51
+[17-Feb-2025 07:02:32 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubMenuCategory.php:88
+Stack trace:
+#0 {main}
+  thrown in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubMenuCategory.php on line 88
+[18-Feb-2025 12:38:54 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/appteqin/www.deeppanacademy.com/admin/ModelSubQuestionUpload.php:54
+Stack trace:
+#0 {main}
+  thrown in /home/appteqin/www.deeppanacademy.com/admin/ModelSubQuestionUpload.php on line 54
+[18-Feb-2025 15:25:34 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php:53
+Stack trace:
+#0 {main}
+  thrown in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 53
+[19-Feb-2025 02:43:47 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php:51
+Stack trace:
+#0 {main}
+  thrown in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 51
+[19-Feb-2025 04:25:23 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubMenuCategory.php:88
+Stack trace:
+#0 {main}
+  thrown in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubMenuCategory.php on line 88
+[19-Feb-2025 11:25:25 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/appteqin/www.deeppanacademy.com/admin/CourseCategory.php:49
+Stack trace:
+#0 {main}
+  thrown in /home/appteqin/www.deeppanacademy.com/admin/CourseCategory.php on line 49
+[20-Feb-2025 22:17:04 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/appteqin/www.deeppanacademy.com/admin/CourseCategory.php:49
+Stack trace:
+#0 {main}
+  thrown in /home/appteqin/www.deeppanacademy.com/admin/CourseCategory.php on line 49
+[21-Feb-2025 03:23:55 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubMenuCategory.php:88
+Stack trace:
+#0 {main}
+  thrown in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubMenuCategory.php on line 88
+[21-Feb-2025 23:38:17 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php:53
+Stack trace:
+#0 {main}
+  thrown in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 53
+[22-Feb-2025 01:34:11 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/appteqin/www.deeppanacademy.com/admin/ModelSubQuestionUpload.php:54
+Stack trace:
+#0 {main}
+  thrown in /home/appteqin/www.deeppanacademy.com/admin/ModelSubQuestionUpload.php on line 54
+[22-Feb-2025 02:47:48 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php:51
+Stack trace:
+#0 {main}
+  thrown in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 51
+[22-Feb-2025 18:39:14 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/appteqin/www.deeppanacademy.com/admin/CourseCategory.php:49
+Stack trace:
+#0 {main}
+  thrown in /home/appteqin/www.deeppanacademy.com/admin/CourseCategory.php on line 49
+[22-Feb-2025 23:43:46 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubMenuCategory.php:88
+Stack trace:
+#0 {main}
+  thrown in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubMenuCategory.php on line 88
+[23-Feb-2025 19:56:22 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php:53
+Stack trace:
+#0 {main}
+  thrown in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 53
+[23-Feb-2025 21:52:10 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/appteqin/www.deeppanacademy.com/admin/ModelSubQuestionUpload.php:54
+Stack trace:
+#0 {main}
+  thrown in /home/appteqin/www.deeppanacademy.com/admin/ModelSubQuestionUpload.php on line 54
+[23-Feb-2025 23:09:35 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php:51
+Stack trace:
+#0 {main}
+  thrown in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 51
+[25-Feb-2025 07:10:40 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[25-Feb-2025 07:10:40 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[25-Feb-2025 15:26:07 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubMenuCategory.php on line 2
+[25-Feb-2025 15:26:07 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubMenuCategory.php on line 8
+[25-Feb-2025 20:33:15 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[25-Feb-2025 20:33:15 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[26-Feb-2025 03:25:25 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 2
+[26-Feb-2025 03:25:25 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 8
+[26-Feb-2025 06:33:41 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseCategory.php on line 2
+[26-Feb-2025 06:33:41 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseCategory.php on line 8
+[26-Feb-2025 20:01:12 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[26-Feb-2025 20:01:12 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[27-Feb-2025 02:53:46 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 2
+[27-Feb-2025 02:53:46 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 8
+[27-Feb-2025 05:59:04 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseCategory.php on line 2
+[27-Feb-2025 05:59:04 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseCategory.php on line 8
+[27-Feb-2025 19:24:13 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[27-Feb-2025 19:24:13 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[28-Feb-2025 02:25:38 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 2
+[28-Feb-2025 02:25:38 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 8
+[28-Feb-2025 05:20:56 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseCategory.php on line 2
+[28-Feb-2025 05:20:56 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseCategory.php on line 8
+[28-Feb-2025 18:47:55 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[28-Feb-2025 18:47:55 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[01-Mar-2025 01:51:52 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 2
+[01-Mar-2025 01:51:52 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 8
+[01-Mar-2025 04:47:20 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseCategory.php on line 2
+[01-Mar-2025 04:47:20 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseCategory.php on line 8
+[01-Mar-2025 10:46:13 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseCategory.php on line 2
+[01-Mar-2025 10:46:13 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseCategory.php on line 8
+[01-Mar-2025 15:52:05 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 2
+[01-Mar-2025 15:52:05 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 8
+[02-Mar-2025 19:02:56 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubMenuCategory.php on line 2
+[02-Mar-2025 19:02:56 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubMenuCategory.php on line 8
+[03-Mar-2025 19:45:08 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[03-Mar-2025 19:45:08 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[05-Mar-2025 03:49:06 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubMenuCategory.php on line 2
+[05-Mar-2025 03:49:06 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubMenuCategory.php on line 8
+[05-Mar-2025 15:38:45 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/SubMenuCategory.php on line 2
+[05-Mar-2025 15:38:45 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/SubMenuCategory.php on line 8
+[05-Mar-2025 16:11:38 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[05-Mar-2025 16:11:38 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[06-Mar-2025 15:03:47 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[06-Mar-2025 15:03:47 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[07-Mar-2025 08:52:34 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 2
+[07-Mar-2025 08:52:34 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 8
+[08-Mar-2025 01:23:22 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[08-Mar-2025 01:23:22 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[08-Mar-2025 10:48:11 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 2
+[08-Mar-2025 10:48:11 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 8
+[08-Mar-2025 11:11:03 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubMenuCategory.php on line 2
+[08-Mar-2025 11:11:03 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubMenuCategory.php on line 8
+[09-Mar-2025 12:09:25 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 2
+[09-Mar-2025 12:09:25 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 8
+[09-Mar-2025 12:22:16 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubMenuCategory.php on line 2
+[09-Mar-2025 12:22:16 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubMenuCategory.php on line 8
+[10-Mar-2025 13:21:48 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 2
+[10-Mar-2025 13:21:48 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 8
+[10-Mar-2025 13:33:10 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubMenuCategory.php on line 2
+[10-Mar-2025 13:33:10 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubMenuCategory.php on line 8
+[10-Mar-2025 19:55:07 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseCategory.php on line 2
+[10-Mar-2025 19:55:07 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseCategory.php on line 8
+[11-Mar-2025 14:31:47 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 2
+[11-Mar-2025 14:31:47 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 8
+[11-Mar-2025 14:43:08 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubMenuCategory.php on line 2
+[11-Mar-2025 14:43:08 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubMenuCategory.php on line 8
+[12-Mar-2025 07:48:07 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 2
+[12-Mar-2025 07:48:07 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 8
+[12-Mar-2025 16:56:13 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubMenuCategory.php on line 2
+[12-Mar-2025 16:56:13 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubMenuCategory.php on line 8
+[13-Mar-2025 03:55:57 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 2
+[13-Mar-2025 03:55:57 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 8
+[13-Mar-2025 12:00:28 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[13-Mar-2025 12:00:28 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[14-Mar-2025 07:53:04 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubMenuCategory.php on line 2
+[14-Mar-2025 07:53:04 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubMenuCategory.php on line 8
+[15-Mar-2025 18:31:59 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubMenuCategory.php on line 2
+[15-Mar-2025 18:31:59 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubMenuCategory.php on line 8
+[16-Mar-2025 12:57:03 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 2
+[16-Mar-2025 12:57:03 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 8
+[17-Mar-2025 07:18:01 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[17-Mar-2025 07:18:01 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[17-Mar-2025 07:29:30 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubMenuCategory.php on line 2
+[17-Mar-2025 07:29:30 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubMenuCategory.php on line 8
+[17-Mar-2025 16:01:55 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[17-Mar-2025 16:01:55 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[18-Mar-2025 10:33:49 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 2
+[18-Mar-2025 10:33:49 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 8
+[19-Mar-2025 01:44:20 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[19-Mar-2025 01:44:20 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[20-Mar-2025 05:05:19 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 2
+[20-Mar-2025 05:05:19 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 8
+[22-Mar-2025 00:07:12 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[22-Mar-2025 00:07:12 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[23-Mar-2025 08:24:05 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 2
+[23-Mar-2025 08:24:05 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 8
+[23-Mar-2025 21:57:17 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[23-Mar-2025 21:57:17 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[24-Mar-2025 19:22:29 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/SubCategory.php on line 2
+[24-Mar-2025 19:22:29 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/SubCategory.php on line 8
+[25-Mar-2025 06:16:38 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 2
+[25-Mar-2025 06:16:38 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 8
+[25-Mar-2025 19:39:28 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[25-Mar-2025 19:39:28 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[27-Mar-2025 07:59:05 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 2
+[27-Mar-2025 07:59:05 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 8
+[27-Mar-2025 08:09:03 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/ModelSubQuestionUpload.php on line 2
+[27-Mar-2025 08:09:03 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/ModelSubQuestionUpload.php on line 8
+[27-Mar-2025 16:36:05 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/logout.php on line 3
+[27-Mar-2025 16:36:05 UTC] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/appteqin/www.deeppanacademy.com/admin/logout.php on line 4
+[27-Mar-2025 16:36:05 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/logout.php:1) in /home/appteqin/www.deeppanacademy.com/admin/logout.php on line 5
+[29-Mar-2025 10:59:56 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[29-Mar-2025 10:59:56 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[31-Mar-2025 00:18:20 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 2
+[31-Mar-2025 00:18:20 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 8
+[31-Mar-2025 10:24:41 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 2
+[31-Mar-2025 10:24:41 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 8
+[31-Mar-2025 19:34:22 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 2
+[31-Mar-2025 19:34:22 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 8
+[01-Apr-2025 01:57:20 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[01-Apr-2025 01:57:20 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[02-Apr-2025 05:41:47 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/Category.php on line 2
+[02-Apr-2025 05:41:47 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/Category.php on line 8
+[02-Apr-2025 18:55:40 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 2
+[02-Apr-2025 18:55:40 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 8
+[03-Apr-2025 01:16:46 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[03-Apr-2025 01:16:46 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[03-Apr-2025 17:57:13 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/SubMenuCategory.php on line 2
+[03-Apr-2025 17:57:13 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/SubMenuCategory.php on line 8
+[03-Apr-2025 21:20:25 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 2
+[03-Apr-2025 21:20:25 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 8
+[04-Apr-2025 02:52:34 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 2
+[04-Apr-2025 02:52:34 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 8
+[04-Apr-2025 11:14:45 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 2
+[04-Apr-2025 11:14:45 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 8
+[04-Apr-2025 14:50:51 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 2
+[04-Apr-2025 14:50:51 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 8
+[04-Apr-2025 18:16:54 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 2
+[04-Apr-2025 18:16:54 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 8
+[04-Apr-2025 18:25:36 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 2
+[04-Apr-2025 18:25:36 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 8
+[05-Apr-2025 00:24:04 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[05-Apr-2025 00:24:04 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[05-Apr-2025 15:38:37 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 2
+[05-Apr-2025 15:38:37 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 8
+[05-Apr-2025 22:44:18 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 2
+[05-Apr-2025 22:44:18 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 8
+[06-Apr-2025 08:04:21 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 2
+[06-Apr-2025 08:04:21 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 8
+[06-Apr-2025 14:38:34 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 2
+[06-Apr-2025 14:38:34 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 8
+[06-Apr-2025 20:00:26 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 2
+[06-Apr-2025 20:00:26 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 8
+[07-Apr-2025 08:59:07 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 2
+[07-Apr-2025 08:59:07 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 8
+[08-Apr-2025 13:42:23 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 2
+[08-Apr-2025 13:42:23 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 8
+[08-Apr-2025 18:59:10 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseCategory.php on line 2
+[08-Apr-2025 18:59:10 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseCategory.php on line 8
+[10-Apr-2025 07:15:21 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 2
+[10-Apr-2025 07:15:21 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 8
+[10-Apr-2025 18:09:46 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[10-Apr-2025 18:09:46 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[10-Apr-2025 19:15:19 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 2
+[10-Apr-2025 19:15:19 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 8
+[12-Apr-2025 03:23:20 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[12-Apr-2025 03:23:20 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[12-Apr-2025 04:09:39 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 2
+[12-Apr-2025 04:09:39 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 8
+[13-Apr-2025 18:23:00 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubMenuCategory.php on line 2
+[13-Apr-2025 18:23:00 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubMenuCategory.php on line 8
+[14-Apr-2025 04:33:01 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[14-Apr-2025 04:33:01 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[14-Apr-2025 05:14:00 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 2
+[14-Apr-2025 05:14:00 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 8
+[15-Apr-2025 08:13:59 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[15-Apr-2025 08:13:59 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[19-Apr-2025 13:46:00 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 2
+[19-Apr-2025 13:46:00 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 8
+[22-Apr-2025 00:15:14 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[22-Apr-2025 00:15:14 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[22-Apr-2025 16:53:08 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[22-Apr-2025 16:53:08 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[24-Apr-2025 03:33:32 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 2
+[24-Apr-2025 03:33:32 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 8
+[24-Apr-2025 05:09:20 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/logout.php on line 3
+[24-Apr-2025 05:09:20 UTC] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/appteqin/www.deeppanacademy.com/admin/logout.php on line 4
+[24-Apr-2025 05:09:20 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/logout.php:1) in /home/appteqin/www.deeppanacademy.com/admin/logout.php on line 5
+[25-Apr-2025 10:02:44 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 2
+[25-Apr-2025 10:02:44 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 8
+[27-Apr-2025 07:53:23 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 2
+[27-Apr-2025 07:53:23 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 8
+[29-Apr-2025 00:14:24 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 2
+[29-Apr-2025 00:14:24 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 8
+[29-Apr-2025 07:11:41 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[29-Apr-2025 07:11:41 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[29-Apr-2025 23:53:01 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 2
+[29-Apr-2025 23:53:01 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 8
+[30-Apr-2025 20:50:40 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[30-Apr-2025 20:50:40 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[02-May-2025 16:41:46 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 2
+[02-May-2025 16:41:46 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 8
+[04-May-2025 13:59:27 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 2
+[04-May-2025 13:59:27 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 8
+[06-May-2025 11:05:20 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 2
+[06-May-2025 11:05:20 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 8
+[08-May-2025 08:23:32 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 2
+[08-May-2025 08:23:32 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 8
+[08-May-2025 14:36:54 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 2
+[08-May-2025 14:36:54 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 8
+[09-May-2025 11:22:29 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[09-May-2025 11:22:29 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[10-May-2025 15:05:17 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 2
+[10-May-2025 15:05:17 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 8
+[11-May-2025 04:33:25 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[11-May-2025 04:33:25 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[11-May-2025 12:01:03 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[11-May-2025 12:01:03 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[19-May-2025 09:17:22 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[19-May-2025 09:17:22 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[21-May-2025 06:35:42 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[21-May-2025 06:35:42 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[21-May-2025 14:50:27 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 2
+[21-May-2025 14:50:27 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 8
+[21-May-2025 19:02:35 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 2
+[21-May-2025 19:02:35 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 8
+[22-May-2025 08:23:40 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[22-May-2025 08:23:40 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[25-May-2025 02:08:51 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[25-May-2025 02:08:51 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[26-May-2025 16:08:57 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 2
+[26-May-2025 16:08:57 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 8
+[26-May-2025 16:09:18 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 2
+[26-May-2025 16:09:18 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 8
+[26-May-2025 16:09:25 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 2
+[26-May-2025 16:09:25 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 8
+[26-May-2025 16:09:30 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseCategory.php on line 2
+[26-May-2025 16:09:30 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseCategory.php on line 8
+[26-May-2025 16:09:35 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/SubCategory.php on line 2
+[26-May-2025 16:09:35 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/SubCategory.php on line 8
+[26-May-2025 16:09:36 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/Category.php on line 2
+[26-May-2025 16:09:36 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/Category.php on line 8
+[26-May-2025 16:09:41 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[26-May-2025 16:09:41 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[26-May-2025 16:10:01 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[26-May-2025 16:10:01 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[26-May-2025 16:10:31 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[26-May-2025 16:10:31 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[26-May-2025 16:10:39 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[26-May-2025 16:10:39 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[26-May-2025 16:11:05 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[26-May-2025 16:11:05 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[26-May-2025 16:17:17 UTC] PHP Warning:  rmdir(Materials//): No such file or directory in /home/appteqin/www.deeppanacademy.com/admin/action.php on line 614
+[26-May-2025 16:17:18 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[26-May-2025 16:17:18 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[27-May-2025 05:42:52 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 2
+[27-May-2025 05:42:52 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 8
+[27-May-2025 05:42:55 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/Category.php on line 2
+[27-May-2025 05:42:55 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/Category.php on line 8
+[27-May-2025 05:43:12 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 2
+[27-May-2025 05:43:12 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 8
+[27-May-2025 05:43:13 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/Category.php on line 2
+[27-May-2025 05:43:13 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/Category.php on line 8
+[27-May-2025 05:43:16 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/Category.php on line 2
+[27-May-2025 05:43:16 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/Category.php on line 8
+[27-May-2025 05:43:16 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/SubMenuCategory.php on line 2
+[27-May-2025 05:43:16 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/SubMenuCategory.php on line 8
+[27-May-2025 05:43:17 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 2
+[27-May-2025 05:43:17 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 8
+[27-May-2025 05:44:21 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/Category.php on line 2
+[27-May-2025 05:44:21 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/Category.php on line 8
+[30-May-2025 12:31:17 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 2
+[30-May-2025 12:31:17 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 8
+[30-May-2025 12:42:31 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/Category.php on line 2
+[30-May-2025 12:42:31 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/Category.php on line 8
+[30-May-2025 12:43:02 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/SubMenuCategory.php on line 2
+[30-May-2025 12:43:02 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/SubMenuCategory.php on line 8
+[30-May-2025 12:43:04 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseCategory.php on line 2
+[30-May-2025 12:43:04 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseCategory.php on line 8
+[30-May-2025 12:43:07 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 2
+[30-May-2025 12:43:07 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 8
+[30-May-2025 12:43:15 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/ModelSubQuestionUpload.php on line 2
+[30-May-2025 12:43:15 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/ModelSubQuestionUpload.php on line 8
+[30-May-2025 12:43:44 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/ModelSubQuestionUpload.php on line 2
+[30-May-2025 12:43:44 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/ModelSubQuestionUpload.php on line 8
+[30-May-2025 12:53:55 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/ModelSubQuestionUpload.php on line 2
+[30-May-2025 12:53:55 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/ModelSubQuestionUpload.php on line 8
+[30-May-2025 12:55:44 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/ModelSubQuestionUpload.php on line 2
+[30-May-2025 12:55:44 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/ModelSubQuestionUpload.php on line 8
+[30-May-2025 12:56:40 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/ModelSubQuestionUpload.php on line 2
+[30-May-2025 12:56:40 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/ModelSubQuestionUpload.php on line 8
+[30-May-2025 12:57:45 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/ModelSubQuestionUpload.php on line 2
+[30-May-2025 12:57:45 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/ModelSubQuestionUpload.php on line 8
+[30-May-2025 12:58:36 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/ModelSubQuestionUpload.php on line 2
+[30-May-2025 12:58:36 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/ModelSubQuestionUpload.php on line 8
+[31-May-2025 23:02:23 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[31-May-2025 23:02:23 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[02-Jun-2025 10:56:22 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 2
+[02-Jun-2025 10:56:22 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 8
+[02-Jun-2025 11:07:36 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/Category.php on line 2
+[02-Jun-2025 11:07:36 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/Category.php on line 8
+[02-Jun-2025 11:07:37 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubMenuCategory.php on line 2
+[02-Jun-2025 11:07:37 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubMenuCategory.php on line 8
+[02-Jun-2025 11:07:38 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/SubMenuCategory.php on line 2
+[02-Jun-2025 11:07:38 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/SubMenuCategory.php on line 8
+[02-Jun-2025 11:07:39 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[02-Jun-2025 11:07:39 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[02-Jun-2025 11:07:50 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseCategory.php on line 2
+[02-Jun-2025 11:07:50 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseCategory.php on line 8
+[02-Jun-2025 11:07:53 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 2
+[02-Jun-2025 11:07:53 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 8
+[02-Jun-2025 11:07:55 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseCategory.php on line 2
+[02-Jun-2025 11:07:55 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseCategory.php on line 8
+[02-Jun-2025 11:07:56 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/SubMenuCategory.php on line 2
+[02-Jun-2025 11:07:56 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/SubMenuCategory.php on line 8
+[02-Jun-2025 11:08:00 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/ModelSubQuestionUpload.php on line 2
+[02-Jun-2025 11:08:00 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/ModelSubQuestionUpload.php on line 8
+[02-Jun-2025 11:08:17 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/ModelSubQuestionUpload.php on line 2
+[02-Jun-2025 11:08:17 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/ModelSubQuestionUpload.php on line 8
+[03-Jun-2025 01:01:15 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[03-Jun-2025 01:01:15 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[04-Jun-2025 20:34:12 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[04-Jun-2025 20:34:12 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[06-Jun-2025 12:40:29 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[06-Jun-2025 12:40:29 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[10-Jun-2025 11:18:42 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[10-Jun-2025 11:18:42 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[12-Jun-2025 08:20:05 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[12-Jun-2025 08:20:05 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[12-Jun-2025 22:57:00 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/SubCategory.php on line 2
+[12-Jun-2025 22:57:00 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/SubCategory.php on line 8
+[15-Jun-2025 10:09:59 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[15-Jun-2025 10:09:59 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[15-Jun-2025 22:05:06 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[15-Jun-2025 22:05:06 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[16-Jun-2025 23:44:23 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[16-Jun-2025 23:44:23 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[18-Jun-2025 10:33:48 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[18-Jun-2025 10:33:48 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[23-Jun-2025 02:23:08 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 2
+[23-Jun-2025 02:23:08 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 8
+[26-Jun-2025 07:42:29 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 2
+[26-Jun-2025 07:42:29 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 8
+[26-Jun-2025 07:57:21 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/Category.php on line 2
+[26-Jun-2025 07:57:21 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/Category.php on line 8
+[26-Jun-2025 07:57:23 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/SubMenuCategory.php on line 2
+[26-Jun-2025 07:57:23 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/SubMenuCategory.php on line 8
+[26-Jun-2025 07:57:24 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseCategory.php on line 2
+[26-Jun-2025 07:57:24 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseCategory.php on line 8
+[26-Jun-2025 07:57:25 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[26-Jun-2025 07:57:25 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[26-Jun-2025 07:57:25 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/QuestionCategory.php on line 2
+[26-Jun-2025 07:57:25 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/QuestionCategory.php on line 8
+[26-Jun-2025 07:57:26 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[26-Jun-2025 07:57:26 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[26-Jun-2025 07:57:39 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[26-Jun-2025 07:57:39 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[26-Jun-2025 07:58:09 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[26-Jun-2025 07:58:09 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[26-Jun-2025 07:58:58 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[26-Jun-2025 07:58:58 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[26-Jun-2025 07:59:16 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[26-Jun-2025 07:59:16 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[26-Jun-2025 07:59:31 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[26-Jun-2025 07:59:31 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[26-Jun-2025 07:59:45 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[26-Jun-2025 07:59:45 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[27-Jun-2025 08:57:08 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 2
+[27-Jun-2025 08:57:08 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 8
+[12-Jul-2025 17:35:42 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 2
+[12-Jul-2025 17:35:42 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 8
+[18-Jul-2025 17:37:33 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/QuestionCategory.php on line 2
+[18-Jul-2025 17:37:33 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/QuestionCategory.php on line 8
+[18-Jul-2025 18:51:57 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/Category.php on line 2
+[18-Jul-2025 18:51:57 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/Category.php on line 8
+[18-Jul-2025 21:30:40 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 2
+[18-Jul-2025 21:30:40 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 8
+[19-Jul-2025 00:45:38 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseCategory.php on line 2
+[19-Jul-2025 00:45:38 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseCategory.php on line 8
+[19-Jul-2025 04:49:49 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/SubMenuCategory.php on line 2
+[19-Jul-2025 04:49:49 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/SubMenuCategory.php on line 8
+[19-Jul-2025 05:14:35 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 2
+[19-Jul-2025 05:14:35 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 8
+[19-Jul-2025 05:44:42 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 2
+[19-Jul-2025 05:44:42 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 8
+[19-Jul-2025 06:06:04 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/logout.php on line 3
+[19-Jul-2025 06:06:04 UTC] PHP Warning:  session_destroy(): Trying to destroy uninitialized session in /home/appteqin/www.deeppanacademy.com/admin/logout.php on line 4
+[19-Jul-2025 06:06:04 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/logout.php:1) in /home/appteqin/www.deeppanacademy.com/admin/logout.php on line 5
+[19-Jul-2025 08:54:43 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/SubCategory.php on line 2
+[19-Jul-2025 08:54:43 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/SubCategory.php on line 8
+[19-Jul-2025 09:52:26 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/ModelSubQuestionUpload.php on line 2
+[19-Jul-2025 09:52:26 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/ModelSubQuestionUpload.php on line 8
+[19-Jul-2025 11:08:16 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[19-Jul-2025 11:08:16 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[19-Jul-2025 11:18:07 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/SubCategory.php on line 2
+[19-Jul-2025 11:18:07 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/SubCategory.php on line 8
+[19-Jul-2025 11:38:10 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubMenuCategory.php on line 2
+[19-Jul-2025 11:38:10 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubMenuCategory.php on line 8
+[23-Jul-2025 06:10:15 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 2
+[23-Jul-2025 06:10:15 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 8
+[26-Jul-2025 01:08:03 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 2
+[26-Jul-2025 01:08:03 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 8
+[28-Jul-2025 02:11:49 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/Category.php on line 2
+[28-Jul-2025 02:11:49 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/Category.php on line 8
+[01-Aug-2025 20:28:34 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 2
+[01-Aug-2025 20:28:34 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 8
+[02-Aug-2025 05:38:37 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 2
+[02-Aug-2025 05:38:37 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 8
+[02-Aug-2025 13:31:30 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 2
+[02-Aug-2025 13:31:30 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 8
+[04-Aug-2025 19:47:06 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 2
+[04-Aug-2025 19:47:06 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 8
+[04-Aug-2025 19:47:09 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 2
+[04-Aug-2025 19:47:09 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 8
+[04-Aug-2025 20:21:51 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 2
+[04-Aug-2025 20:21:51 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/CourseContent.php on line 8
+[04-Aug-2025 20:21:56 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/Category.php on line 2
+[04-Aug-2025 20:21:56 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/Category.php on line 8
+[04-Aug-2025 20:21:59 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 2
+[04-Aug-2025 20:21:59 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 8
+[04-Aug-2025 20:21:59 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 2
+[04-Aug-2025 20:21:59 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 8
+[04-Aug-2025 20:22:04 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/ModelSubQuestionUpload.php on line 2
+[04-Aug-2025 20:22:04 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/ModelSubQuestionUpload.php on line 8
+[04-Aug-2025 20:23:26 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/ModelSubQuestionUpload.php on line 2
+[04-Aug-2025 20:23:26 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/ModelSubQuestionUpload.php on line 8
+[04-Aug-2025 20:23:39 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/ModelSubQuestionUpload.php on line 2
+[04-Aug-2025 20:23:39 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/ModelSubQuestionUpload.php on line 8
+[04-Aug-2025 20:44:10 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/Category.php on line 2
+[04-Aug-2025 20:44:10 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/Category.php on line 8
+[25-Aug-2025 00:21:42 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 2
+[25-Aug-2025 00:21:42 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 8
+[02-Sep-2025 11:47:55 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 2
+[02-Sep-2025 11:47:56 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 8
+[02-Sep-2025 23:32:51 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 2
+[02-Sep-2025 23:32:51 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/appteqin/www.deeppanacademy.com/admin/include/dbconnection.php:16) in /home/appteqin/www.deeppanacademy.com/admin/index.php on line 8
+[11-Sep-2025 06:47:37 UTC] PHP Notice:  Undefined index: difficulty in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 61
+[11-Sep-2025 06:47:37 UTC] PHP Notice:  Undefined index: difficulty in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 61
+[11-Sep-2025 06:47:37 UTC] PHP Notice:  Undefined index: difficulty in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 61
+[11-Sep-2025 06:47:37 UTC] PHP Notice:  Undefined index: difficulty in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 61
+[11-Sep-2025 06:47:38 UTC] PHP Notice:  Undefined index: pdf_link in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 67
+[11-Sep-2025 06:47:38 UTC] PHP Notice:  Undefined index: pdf_link in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 67
+[11-Sep-2025 06:47:38 UTC] PHP Notice:  Undefined index: pdf_link in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 67
+[11-Sep-2025 06:47:38 UTC] PHP Notice:  Undefined index: pdf_link in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 67
+[11-Sep-2025 06:47:38 UTC] PHP Notice:  Undefined index: pdf_link in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 67
+[11-Sep-2025 07:05:10 UTC] PHP Notice:  Undefined index: difficulty in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 61
+[11-Sep-2025 07:05:10 UTC] PHP Notice:  Undefined index: difficulty in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 61
+[11-Sep-2025 07:05:10 UTC] PHP Notice:  Undefined index: difficulty in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 61
+[11-Sep-2025 07:05:10 UTC] PHP Notice:  Undefined index: difficulty in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 61
+[11-Sep-2025 07:05:12 UTC] PHP Notice:  Undefined index: pdf_link in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 67
+[11-Sep-2025 07:05:12 UTC] PHP Notice:  Undefined index: pdf_link in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 67
+[11-Sep-2025 07:05:12 UTC] PHP Notice:  Undefined index: pdf_link in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 67
+[11-Sep-2025 07:05:12 UTC] PHP Notice:  Undefined index: pdf_link in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 67
+[11-Sep-2025 07:05:12 UTC] PHP Notice:  Undefined index: pdf_link in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 67
+[11-Sep-2025 07:17:40 UTC] PHP Notice:  Undefined index: pdf_link in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 67
+[11-Sep-2025 07:17:40 UTC] PHP Notice:  Undefined index: pdf_link in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 67
+[11-Sep-2025 07:17:40 UTC] PHP Notice:  Undefined index: pdf_link in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 67
+[11-Sep-2025 07:17:40 UTC] PHP Notice:  Undefined index: pdf_link in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 67
+[11-Sep-2025 07:17:40 UTC] PHP Notice:  Undefined index: pdf_link in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 67
+[11-Sep-2025 07:26:14 UTC] PHP Notice:  Undefined index: difficulty in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 61
+[11-Sep-2025 07:26:14 UTC] PHP Notice:  Undefined index: difficulty in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 61
+[11-Sep-2025 07:26:14 UTC] PHP Notice:  Undefined index: difficulty in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 61
+[11-Sep-2025 07:26:14 UTC] PHP Notice:  Undefined index: difficulty in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 61
+[11-Sep-2025 07:27:39 UTC] PHP Notice:  Undefined index: difficulty in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 61
+[11-Sep-2025 07:27:39 UTC] PHP Notice:  Undefined index: difficulty in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 61
+[11-Sep-2025 07:27:39 UTC] PHP Notice:  Undefined index: difficulty in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 61
+[11-Sep-2025 07:27:39 UTC] PHP Notice:  Undefined index: difficulty in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 61
+[11-Sep-2025 07:31:43 UTC] PHP Notice:  Undefined index: pdf_link in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 67
+[11-Sep-2025 07:31:43 UTC] PHP Notice:  Undefined index: pdf_link in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 67
+[11-Sep-2025 07:31:43 UTC] PHP Notice:  Undefined index: pdf_link in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 67
+[11-Sep-2025 07:31:43 UTC] PHP Notice:  Undefined index: pdf_link in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 67
+[11-Sep-2025 07:31:43 UTC] PHP Notice:  Undefined index: pdf_link in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 67
+[11-Sep-2025 07:31:45 UTC] PHP Notice:  Undefined index: difficulty in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 61
+[11-Sep-2025 07:31:45 UTC] PHP Notice:  Undefined index: difficulty in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 61
+[11-Sep-2025 07:31:45 UTC] PHP Notice:  Undefined index: difficulty in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 61
+[11-Sep-2025 07:31:45 UTC] PHP Notice:  Undefined index: difficulty in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 61
+[11-Sep-2025 07:31:48 UTC] PHP Notice:  Undefined index: pdf_link in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 67
+[11-Sep-2025 07:31:48 UTC] PHP Notice:  Undefined index: pdf_link in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 67
+[11-Sep-2025 07:31:48 UTC] PHP Notice:  Undefined index: pdf_link in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 67
+[11-Sep-2025 07:31:48 UTC] PHP Notice:  Undefined index: pdf_link in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 67
+[11-Sep-2025 07:31:48 UTC] PHP Notice:  Undefined index: pdf_link in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 67
+[11-Sep-2025 07:37:24 UTC] PHP Notice:  Undefined index: difficulty in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 61
+[11-Sep-2025 07:37:24 UTC] PHP Notice:  Undefined index: difficulty in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 61
+[11-Sep-2025 07:37:24 UTC] PHP Notice:  Undefined index: difficulty in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 61
+[11-Sep-2025 07:37:24 UTC] PHP Notice:  Undefined index: difficulty in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 61
+[11-Sep-2025 07:38:31 UTC] PHP Notice:  Undefined index: difficulty in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 61
+[11-Sep-2025 07:38:31 UTC] PHP Notice:  Undefined index: difficulty in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 61
+[11-Sep-2025 07:38:31 UTC] PHP Notice:  Undefined index: difficulty in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 61
+[11-Sep-2025 07:38:31 UTC] PHP Notice:  Undefined index: difficulty in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 61
+[11-Sep-2025 07:40:16 UTC] PHP Notice:  Undefined index: difficulty in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 61
+[11-Sep-2025 07:40:16 UTC] PHP Notice:  Undefined index: difficulty in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 61
+[11-Sep-2025 07:40:16 UTC] PHP Notice:  Undefined index: difficulty in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 61
+[11-Sep-2025 07:40:16 UTC] PHP Notice:  Undefined index: difficulty in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 61
+[11-Sep-2025 07:41:07 UTC] PHP Notice:  Undefined index: pdf_link in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 67
+[11-Sep-2025 07:41:07 UTC] PHP Notice:  Undefined index: pdf_link in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 67
+[11-Sep-2025 07:41:07 UTC] PHP Notice:  Undefined index: pdf_link in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 67
+[11-Sep-2025 07:41:07 UTC] PHP Notice:  Undefined index: pdf_link in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 67
+[11-Sep-2025 07:41:07 UTC] PHP Notice:  Undefined index: pdf_link in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 67
+[11-Sep-2025 07:41:25 UTC] PHP Notice:  Undefined index: pdf_link in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 67
+[11-Sep-2025 07:41:25 UTC] PHP Notice:  Undefined index: pdf_link in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 67
+[11-Sep-2025 07:41:25 UTC] PHP Notice:  Undefined index: pdf_link in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 67
+[11-Sep-2025 07:41:25 UTC] PHP Notice:  Undefined index: pdf_link in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 67
+[11-Sep-2025 07:41:25 UTC] PHP Notice:  Undefined index: pdf_link in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 67
+[11-Sep-2025 07:41:31 UTC] PHP Notice:  Undefined index: difficulty in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 61
+[11-Sep-2025 07:41:31 UTC] PHP Notice:  Undefined index: difficulty in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 61
+[11-Sep-2025 07:41:31 UTC] PHP Notice:  Undefined index: difficulty in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 61
+[11-Sep-2025 07:41:31 UTC] PHP Notice:  Undefined index: difficulty in /home/appteqin/www.deeppanacademy.com/admin/QuestionSubCategory.php on line 61
+[11-Sep-2025 09:24:48 UTC] PHP Notice:  Undefined index: pdf_link in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 67
+[11-Sep-2025 09:24:48 UTC] PHP Notice:  Undefined index: pdf_link in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 67
+[11-Sep-2025 09:24:48 UTC] PHP Notice:  Undefined index: pdf_link in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 67
+[11-Sep-2025 09:24:48 UTC] PHP Notice:  Undefined index: pdf_link in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 67
+[11-Sep-2025 09:24:48 UTC] PHP Notice:  Undefined index: pdf_link in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 67
+[11-Sep-2025 09:29:19 UTC] PHP Notice:  Undefined index: pdf_link in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 67
+[11-Sep-2025 09:29:19 UTC] PHP Notice:  Undefined index: pdf_link in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 67
+[11-Sep-2025 09:29:19 UTC] PHP Notice:  Undefined index: pdf_link in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 67
+[11-Sep-2025 09:29:19 UTC] PHP Notice:  Undefined index: pdf_link in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 67
+[11-Sep-2025 09:29:19 UTC] PHP Notice:  Undefined index: pdf_link in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 67
+[11-Sep-2025 09:45:13 UTC] PHP Notice:  Undefined index: pdf_link in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 67
+[11-Sep-2025 09:45:13 UTC] PHP Notice:  Undefined index: pdf_link in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 67
+[11-Sep-2025 09:45:13 UTC] PHP Notice:  Undefined index: pdf_link in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 67
+[11-Sep-2025 09:45:13 UTC] PHP Notice:  Undefined index: pdf_link in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 67
+[11-Sep-2025 09:45:13 UTC] PHP Notice:  Undefined index: pdf_link in /home/appteqin/www.deeppanacademy.com/admin/ModelQuestionUpload.php on line 67

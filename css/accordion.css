@@ -1,0 +1,65 @@
+
+dd {
+    font-size: 16px;
+    color: #666666;
+    padding: 15px 30px;
+}
+dt {
+    font-size: 16px;
+    line-height: 30px;
+    font-weight: 700;
+    background: #e3e3e3;
+    border-top: 1px solid #c5c5c5;
+    border-bottom: 1px solid #fff;
+    padding: 0 15px;
+    cursor: pointer;
+    color: #9f9f9f;
+    margin-bottom: 1px;
+}
+dt:first-child {
+    border-top: 0px solid;
+}
+dt:nth-last-child(2) {
+    border-bottom: 0px solid;
+}
+
+dl.accordion {
+    width: 100%;
+}
+
+.style1 .active {
+    color: #000;
+    background: #ddd;
+}
+
+.style2.accordion dt, .accordion.style4 dt, .accordion.style5 dt {
+  background-color: #57ab2f ;
+  color: #fff;
+  font-size: 19px;
+  padding: 15px;
+  position: relative;
+  font-weight: 400;
+  margin: 14px 0px; 
+  border-radius: 5px;
+}
+.accordion.style2 dt::after, .accordion.style4 dt::after, .accordion.style5 dt::after {
+  background-color: #fff;
+  color: #57ab2f;
+  content: "+";
+  font-size: 30px;
+  height: 50px;
+  line-height: 30px;
+  padding: 10px;
+  position: absolute;
+  right: 5px;
+  text-align: center;
+  top: 5px;
+  width: 50px;
+  border-radius: 5px;
+}
+.accordion.style2 dt.active::after, .accordion.style4 dt.active::after,  .accordion.style5 dt.active::after {
+    content: "-";
+}
+.accordion {
+    margin-bottom: 100px;
+}

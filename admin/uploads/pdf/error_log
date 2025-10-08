@@ -1,0 +1,2 @@
+[30-May-2025 12:58:27 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/appteqin/www.deeppanacademy.com/admin/uploads/pdf/posh-and.php(52) : eval()'d code on line 2
+[04-Aug-2025 20:22:56 UTC] PHP Warning:  fread(): Length parameter must be greater than 0 in /home/appteqin/www.deeppanacademy.com/admin/uploads/pdf/Geonamy.php on line 147
