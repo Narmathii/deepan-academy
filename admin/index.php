@@ -16,6 +16,7 @@
     <?php include "include/header-top.php" ?>
  
     <div class="content">
+        
             <!-- Animated -->
             <div class="animated fadeIn">
                 <!-- Widgets  -->
